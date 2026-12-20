@@ -1,0 +1,21 @@
+test_conferencia_invalida_retorna_400 (test_recebimento.TestApiSimulada.test_conferencia_invalida_retorna_400) ... ok
+test_conferencia_valida_retorna_201 (test_recebimento.TestApiSimulada.test_conferencia_valida_retorna_201) ... ok
+test_metodo_errado_retorna_405 (test_recebimento.TestApiSimulada.test_metodo_errado_retorna_405) ... ok
+test_rota_desconhecida_retorna_404 (test_recebimento.TestApiSimulada.test_rota_desconhecida_retorna_404) ... ok
+test_saude_retorna_200 (test_recebimento.TestApiSimulada.test_saude_retorna_200) ... ok
+test_booleano_nao_conta_como_numero (test_recebimento.TestConferirSku.test_booleano_nao_conta_como_numero) ... ok
+test_contagem_igual_fica_ok (test_recebimento.TestConferirSku.test_contagem_igual_fica_ok) ... ok
+test_contagem_maior_fica_sobrando (test_recebimento.TestConferirSku.test_contagem_maior_fica_sobrando) ... ok
+test_contagem_menor_fica_faltando (test_recebimento.TestConferirSku.test_contagem_menor_fica_faltando) ... ok
+test_negativo_e_rejeitado (test_recebimento.TestConferirSku.test_negativo_e_rejeitado) ... ok
+test_texto_e_rejeitado (test_recebimento.TestConferirSku.test_texto_e_rejeitado) ... ok
+test_zero_e_valido (test_recebimento.TestConferirSku.test_zero_e_valido) ... ok
+test_sku_duplicado_e_rejeitado (test_recebimento.TestConferirVisita.test_sku_duplicado_e_rejeitado) ... ok
+test_skus_contados_separados (test_recebimento.TestConferirVisita.test_skus_contados_separados) ... ok
+test_visita_vazia_e_rejeitada (test_recebimento.TestConferirVisita.test_visita_vazia_e_rejeitada) ... ok
+test_join_com_where_acha_so_divergentes (test_recebimento.TestSqlBasico.test_join_com_where_acha_so_divergentes) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
