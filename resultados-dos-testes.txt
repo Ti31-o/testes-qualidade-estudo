@@ -1,3 +1,9 @@
+test_conferencia_valida_retorna_201 (test_api_http.TestApiHttpReal.test_conferencia_valida_retorna_201) ... ok
+test_contagem_negativa_retorna_400 (test_api_http.TestApiHttpReal.test_contagem_negativa_retorna_400) ... ok
+test_metodo_errado_retorna_405 (test_api_http.TestApiHttpReal.test_metodo_errado_retorna_405) ... ok
+test_rota_desconhecida_retorna_404 (test_api_http.TestApiHttpReal.test_rota_desconhecida_retorna_404) ... ok
+test_saude_retorna_200 (test_api_http.TestApiHttpReal.test_saude_retorna_200) ... ok
+test_sku_duplicado_retorna_400 (test_api_http.TestApiHttpReal.test_sku_duplicado_retorna_400) ... ok
 test_conferencia_invalida_retorna_400 (test_recebimento.TestApiSimulada.test_conferencia_invalida_retorna_400) ... ok
 test_conferencia_valida_retorna_201 (test_recebimento.TestApiSimulada.test_conferencia_valida_retorna_201) ... ok
 test_metodo_errado_retorna_405 (test_recebimento.TestApiSimulada.test_metodo_errado_retorna_405) ... ok
@@ -16,6 +22,6 @@ test_visita_vazia_e_rejeitada (test_recebimento.TestConferirVisita.test_visita_v
 test_join_com_where_acha_so_divergentes (test_recebimento.TestSqlBasico.test_join_com_where_acha_so_divergentes) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 0.001s
+Ran 22 tests in 0.547s
 
 OK
